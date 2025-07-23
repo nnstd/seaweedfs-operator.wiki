@@ -114,20 +114,6 @@ spec:
     storageClassName: "fast-ssd"
     volumeServerDiskCount: 1
   
-  # Pod placement
-  affinity:
-    podAntiAffinity:
-      preferredDuringSchedulingIgnoredDuringExecution:
-      - weight: 100
-        podAffinityTerm:
-          labelSelector:
-            matchExpressions:
-            - key: app.kubernetes.io/name
-              operator: In
-              values:
-              - seaweed
-          topologyKey: kubernetes.io/hostname
-  
   # Node selection
   nodeSelector:
     storage: ssd
