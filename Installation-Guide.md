@@ -27,7 +27,7 @@ Helm is the recommended installation method as it provides easy management and u
 #### 1. Add the Helm Repository
 
 ```bash
-helm repo add seaweedfs-operator https://seaweedfs.github.io/seaweedfs-operator
+helm repo add seaweedfs-operator https://nnstd.github.io/seaweedfs-operator
 helm repo update
 ```
 
@@ -436,7 +436,7 @@ For installation issues and support:
 
 ## Related Resources
 
-- [Quick Start](Quick-Start.md) - Get started with SeaweedFS
-- [Configuration Reference](Configuration-Reference.md) - Detailed configuration options
-- [Seaweed Resource](Seaweed-Resource.md) - Main SeaweedFS cluster resource
-- [BucketClaim Resource](BucketClaim-Resource.md) - Bucket management resource 
+- [Quick Start](https://github.com/nnstd/seaweedfs-operator/wiki/Quick-Start) - Get started with SeaweedFS
+- [Configuration Reference](https://github.com/nnstd/seaweedfs-operator/wiki/Configuration-Reference) - Detailed configuration options
+- [Seaweed Resource](https://github.com/nnstd/seaweedfs-operator/wiki/Seaweed-Resource) - Main SeaweedFS cluster resource
+- [BucketClaim Resource](https://github.com/nnstd/seaweedfs-operator/wiki/BucketClaim-Resource) - Bucket management resource 

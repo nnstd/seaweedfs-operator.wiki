@@ -216,7 +216,6 @@ Admin UI supports basic authentication with username/password or secret referenc
 
 ## Related Resources
 
-- [BucketClaim Resource](BucketClaim-Resource.md) - Bucket management
-- [Installation Guide](Installation-Guide.md) - How to install the operator
-- [Configuration Reference](Configuration-Reference.md) - Detailed configuration options
-- [Examples](examples/) - Practical examples 
+- [BucketClaim Resource](https://github.com/nnstd/seaweedfs-operator/wiki/BucketClaim-Resource) - Bucket management
+- [Installation Guide](https://github.com/nnstd/seaweedfs-operator/wiki/Installation-Guide) - How to install the operator
+- [Configuration Reference](https://github.com/nnstd/seaweedfs-operator/wiki/Configuration-Reference) - Detailed configuration options

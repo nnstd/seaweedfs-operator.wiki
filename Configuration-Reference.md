@@ -317,7 +317,7 @@ spec:
 
 ## Related Resources
 
-- [Seaweed Resource](Seaweed-Resource.md) - Main SeaweedFS cluster resource
-- [BucketClaim Resource](BucketClaim-Resource.md) - Bucket management resource
-- [Quick Start](Quick-Start.md) - Getting started guide
+- [Seaweed Resource](https://github.com/nnstd/seaweedfs-operator/wiki/Seaweed-Resource) - Main SeaweedFS cluster resource
+- [BucketClaim Resource](https://github.com/nnstd/seaweedfs-operator/wiki/BucketClaim-Resource) - Bucket management resource
+- [Quick Start](https://github.com/nnstd/seaweedfs-operator/wiki/Quick-Start.md) - Getting started guide
 - [Examples](examples/) - Practical configuration examples 

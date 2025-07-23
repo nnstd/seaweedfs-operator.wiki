@@ -291,7 +291,7 @@ kubectl get events --field-selector involvedObject.name=my-bucket
 
 ## Related Resources
 
-- [BucketClaim Resource](../BucketClaim-Resource.md) - Complete API reference
-- [Seaweed Resource](../Seaweed-Resource.md) - SeaweedFS cluster management
-- [Installation Guide](../Installation-Guide.md) - Operator installation
-- [Configuration Reference](../Configuration-Reference.md) - Detailed configuration options 
+- [BucketClaim Resource](https://github.com/nnstd/seaweedfs-operator/wiki/BucketClaim-Resource) - Complete API reference
+- [Seaweed Resource](https://github.com/nnstd/seaweedfs-operator/wiki/Seaweed-Resource) - SeaweedFS cluster management
+- [Installation Guide](https://github.com/nnstd/seaweedfs-operator/wiki/Installation-Guide) - Operator installation
+- [Configuration Reference](https://github.com/nnstd/seaweedfs-operator/wiki/Configuration-Reference) - Detailed configuration options 
