@@ -1,5 +1,3 @@
-# BucketClaim Resource
-
 The `BucketClaim` resource allows you to create and manage S3-compatible buckets in SeaweedFS clusters through Kubernetes custom resources.
 
 ## Overview

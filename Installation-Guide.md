@@ -1,5 +1,3 @@
-# Installation Guide
-
 This guide covers different methods to install the SeaweedFS operator in your Kubernetes cluster.
 
 ## Prerequisites

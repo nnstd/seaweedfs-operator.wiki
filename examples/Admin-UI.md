@@ -1,5 +1,3 @@
-# SeaweedFS with Admin UI
-
 This example demonstrates how to deploy SeaweedFS with the Admin UI for cluster management and monitoring.
 
 ## Overview

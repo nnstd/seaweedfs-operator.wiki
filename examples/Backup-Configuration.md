@@ -1,5 +1,3 @@
-# SeaweedFS with Backup Configuration
-
 This example demonstrates how to configure SeaweedFS with backup capabilities using various storage backends.
 
 ## Overview

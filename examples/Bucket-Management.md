@@ -1,5 +1,3 @@
-# Bucket Management Examples
-
 This page provides practical examples of using the BucketClaim resource to manage buckets in SeaweedFS clusters.
 
 ## Prerequisites

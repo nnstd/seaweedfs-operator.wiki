@@ -1,5 +1,3 @@
-# Quick Start Guide
-
 This guide will help you get started with the SeaweedFS operator and create your first bucket using the BucketClaim resource.
 
 ## Prerequisites

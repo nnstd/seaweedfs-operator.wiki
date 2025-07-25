@@ -1,5 +1,3 @@
-# SeaweedFS Operator Wiki
-
 Welcome to the SeaweedFS Operator wiki!
 
 ## Overview

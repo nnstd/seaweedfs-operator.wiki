@@ -1,5 +1,3 @@
-# Basic SeaweedFS Cluster
-
 This example demonstrates how to create a basic SeaweedFS cluster with minimal configuration.
 
 ## Overview

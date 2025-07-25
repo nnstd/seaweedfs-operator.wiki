@@ -1,5 +1,3 @@
-# Seaweed Resource
-
 The `Seaweed` resource is the main custom resource for managing SeaweedFS clusters in Kubernetes.
 
 ## Overview

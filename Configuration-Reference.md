@@ -1,5 +1,3 @@
-# Configuration Reference
-
 This page provides a comprehensive reference for all configuration options available in the SeaweedFS operator.
 
 ## Seaweed Resource Configuration
